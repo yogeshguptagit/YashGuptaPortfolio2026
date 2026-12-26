@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yash Gupta</title>
+<meta name="description" content="Yash Gupta is a writer and director. Explore his films Vaani and Think, read his bio, and get in touch.">
+<meta property="og:title" content="Yash Gupta">
+<meta property="og:description" content="Writer and director. Films, bio and contact.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/og-thumbnail.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="538">
+<meta property="og:image:alt" content="Portfolio — Yash Gupta, Writer / Director. Short films about care, technology and people in between.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Yash Gupta">
+<meta name="twitter:description" content="Writer and director. Films, bio and contact.">
+<meta name="twitter:image" content="img/og-thumbnail.jpg">
+<meta name="theme-color" content="#FFFFF0">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFFFF0;--ink:#111;--ink2:#444;--mute:#5E5E5E;--rule:#1A1A1A;--rule2:#C9C9C9;--card:#fff;--accent:#1900EA;--accent2:#1200C4;--band:#1608CC;--r:6px;--m:20px;
+ --font:"Helvetica Neue LT Pro","Helvetica Neue",Helvetica,"Inter",Arial,sans-serif;--sec:96px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url%28%23n%29'/%3E%3C/svg%3E");color:var(--ink);font-family:var(--font);font-size:14px;line-height:1.3;font-weight:400;-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;flex-direction:column}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:var(--r)}
+h1:focus{outline:none}
+img{display:block;max-width:100%;height:auto}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+[hidden]{display:none!important}
+.g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--m);padding:0 var(--m)}
+.cap{font-size:11px;line-height:1.2;letter-spacing:.02em;text-transform:uppercase;font-weight:500}
+.display{font-size:clamp(44px,6vw,86px);line-height:.96;letter-spacing:-.046em;font-weight:400}
+.h2{font-size:clamp(20px,1.7vw,24px);line-height:.95;letter-spacing:-.03em;text-transform:uppercase;font-weight:500}
+.lead{font-size:16px;line-height:1.2;letter-spacing:-.024em;max-width:58ch}
+.lead+.lead{margin-top:10px}
+
+/* header */
+.hdr{padding-top:var(--m)}
+.nav{display:flex;justify-content:flex-end;gap:28px;padding:0 var(--m)}
+.nav a{font-size:11px;font-weight:500;letter-spacing:.02em;text-transform:uppercase;padding:3px 0;border-bottom:1px solid transparent;transition:border-color .12s ease}
+.nav a:hover{border-color:var(--ink)}
+.mq{display:block;overflow:hidden;margin-top:20px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.mq-track{display:flex;width:max-content;animation:mq 45s linear infinite;will-change:transform}
+.mq-track span{white-space:nowrap;font-size:clamp(36px,4.6vw,66px);line-height:1;letter-spacing:-.02em;font-weight:400;padding:.16em .55em .2em 0}
+@keyframes mq{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;background:transparent;border:1px solid #1A1A1A;border-radius:var(--r);padding:3px;min-height:48px;transition:background-color .12s ease,border-color .12s ease}
+.btn .ico{display:grid;place-items:center;width:42px;height:42px;border-radius:4px;background:var(--accent);flex:none;transition:background-color .12s ease}
+.btn .ico svg{width:18px;height:18px;fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.btn .lbl{padding:0 20px 0 16px;font-size:11px;font-weight:500;line-height:1.2;letter-spacing:.02em;text-transform:uppercase;color:var(--ink)}
+.btn:hover .ico{background:var(--accent2)}
+.btn.sm{min-height:38px}.btn.sm .ico{width:32px;height:32px}.btn.sm .ico svg{width:15px;height:15px}.btn.sm .lbl{padding:0 16px 0 12px}
+.btn.plain .lbl{text-transform:none;letter-spacing:0;font-size:14px}
+
+/* hero */
+.hero{min-height:0;display:flex;flex-direction:column;gap:40px;padding-bottom:40px}
+.hero h1{grid-column:4/13;padding-top:32px}
+.hero h1 .th{display:inline-block;height:.72em;width:auto;aspect-ratio:16/9;border-radius:var(--r);vertical-align:-.04em;margin:0 .1em;object-fit:cover}
+.hero-mid{align-items:end;row-gap:20px}
+.hero-mid .b{grid-column:1/4}.hero-mid .s{grid-column:4/9;font-size:clamp(20px,1.9vw,28px);line-height:.9;letter-spacing:-.028em;text-transform:uppercase}.hero-mid .p{grid-column:9/13;max-width:46ch}
+.hero-foot{align-items:center;row-gap:10px}
+.hero-foot .a{grid-column:1/4;display:flex;align-items:center;gap:12px}
+.hero-foot .a i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--card);flex:none}
+.hero-foot .a i svg{width:14px;height:14px;fill:none;stroke:var(--accent2);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.hero-foot a:hover{text-decoration:underline}
+
+/* selections band */
+.band{background:var(--band);padding:28px 0;color:#fff}
+.band .l{grid-column:1/4}
+.band .it{grid-column:span 3}.band .it b{display:block;font-weight:400;font-size:clamp(18px,1.5vw,22px);line-height:1.02;letter-spacing:-.03em;color:#fff}
+.band .it span{display:block;margin-top:6px}
+
+/* sections */
+.sec{padding-top:var(--sec)}
+.rule{border-top:4px solid var(--ink)}
+#bio{padding-top:calc(var(--sec) - 24px)}
+.bar{margin:0 var(--m);border-top:4px solid var(--ink)}
+.sec-h{grid-column:1/-1;padding-bottom:clamp(18px,2vw,28px)}
+.film{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--m);padding:24px 0;border-top:1px solid var(--rule);transition:opacity .18s ease}
+.film:first-child{border-top:0}
+.film .main{grid-column:5/9}.film .media{grid-column:9/13;overflow:hidden;border-radius:var(--r)}
+.film h3{margin-bottom:14px;transition:transform .2s ease}
+.film .tag{margin-bottom:4px;font-weight:500}
+.film .by{color:var(--mute);margin-bottom:14px}
+.wt{font-weight:500}
+.film .media img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r);transition:transform .32s cubic-bezier(.22,.61,.36,1)}
+.film:hover .btn .ico{background:var(--accent2)}
+.film:hover .media img{transform:scale(1.03)}
+.film:hover h3{transform:translateX(2px)}
+.label{grid-column:1/4;padding-top:2px}
+
+/* bio */
+.bio-h{grid-column:1/5;padding-top:14px}
+.bio-b{grid-column:5/13;padding-top:14px}
+.big{font-size:clamp(22px,2.6vw,38px);line-height:1;letter-spacing:-.04em;max-width:30em}
+.big em{font-style:normal;color:var(--mute)}
+.info{margin-top:44px;row-gap:32px}
+.info .i1{grid-column:5/9}.info .i2{grid-column:9/13}
+.info>div{border-top:1px solid var(--rule);padding-top:var(--m)}
+.info .n{font-size:clamp(44px,5vw,72px);line-height:.9;letter-spacing:-.046em;color:var(--ink);margin-bottom:12px}
+.info .h2{margin-bottom:10px}
+.info .lnk{margin-top:12px}
+
+/* contact */
+.contact{background:var(--ink);color:var(--bg);margin-top:var(--sec);padding:calc(var(--sec) - .117 * clamp(44px,6vw,86px)) 0 var(--sec)}
+.contact h2{grid-column:1/8}
+.contact .c{grid-column:9/13;border-top:1px solid rgba(242,242,242,.5);padding-top:var(--m)}
+.contact .c p.lead{font-size:14px;line-height:1.3;letter-spacing:0;margin-bottom:var(--m)}
+.contact .c .cap{margin:16px 0 6px;color:#D0D0D0}
+.contact .btn{background:var(--bg);border-color:transparent}
+.contact .contact-row{display:flex;flex-wrap:wrap;gap:10px}
+
+/* footer */
+.foot{margin-top:auto;padding:36px var(--m)}
+.foot .display{max-width:none}
+.rights{margin-top:16px;font-size:12px;line-height:1.2;font-weight:400;color:var(--mute)}
+.row:last-of-type{padding-bottom:0}
+.home-end{height:0}
+
+/* film pages */
+.fp-top{padding-top:32px;row-gap:20px}
+.fp-top .bk{grid-column:1/-1}
+.fp-top .cr{margin-top:16px}
+.fp-top .cr .cap{color:var(--mute)}
+.fp-top .t{grid-column:4/13}
+.fp-top .t .tag{margin-top:12px;font-size:clamp(20px,1.9vw,28px);line-height:1.1;letter-spacing:-.025em;font-weight:500}
+.back{display:inline-flex;gap:10px;align-items:center}
+.back i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:transparent;border:1px solid #1A1A1A}
+.back i svg{width:14px;height:14px;fill:none;stroke:var(--ink);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.hero-img{margin-top:28px}
+.hi{grid-column:4/13}
+.hero-img .card{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r)}
+.row{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--m);border-top:1px solid var(--rule);padding:16px 0 40px;margin-top:36px}
+.row>.h2{grid-column:1/5}.row>.c{grid-column:5/13}
+.hero-img+.row{margin-top:56px;border-top:4px solid var(--ink)}
+ol.sel{list-style:none;counter-reset:s;margin-bottom:var(--m);max-width:620px}
+ol.sel li{counter-increment:s;position:relative;padding:11px 0 11px 34px;border-top:1px solid var(--rule2);font-size:16px;line-height:1.15;letter-spacing:-.02em}
+ol.sel li:last-child{border-bottom:1px solid var(--rule2)}
+ol.sel li::before{content:counter(s) ".";position:absolute;left:0;color:var(--mute)}
+.one{font-size:16px;line-height:1.15;letter-spacing:-.02em;max-width:620px;padding:11px 0;border-top:1px solid var(--rule2);border-bottom:1px solid var(--rule2);margin-bottom:var(--m)}
+.poster-btn{display:inline-flex;flex-direction:column;align-items:flex-start;gap:8px;max-width:300px;width:100%;text-align:left;cursor:zoom-in}
+.poster-btn img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:var(--r);transition:transform .25s ease}
+.poster-btn:hover img{transform:scale(1.015)}
+.poster-hint{color:var(--mute);transition:color .15s ease}
+.poster-btn:hover .poster-hint{color:var(--ink)}
+
+/* next/previous film nav */
+.fp-next{margin:56px var(--m) 0;padding:24px 0 8px;border-top:4px solid var(--ink);display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.fp-next .cap{color:var(--mute);display:block;margin-bottom:8px}
+.fp-next-link{display:inline-flex;align-items:center;gap:14px;transition:transform .18s ease}
+.fp-next-link:hover{transform:translateX(4px)}
+.fp-next-link.prev:hover{transform:translateX(-4px)}
+.fp-next-link i{display:grid;place-items:center;width:42px;height:42px;border-radius:4px;background:var(--accent);flex:none;transition:background-color .12s ease}
+.fp-next-link i svg{width:18px;height:18px;fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.fp-next-link:hover i{background:var(--accent2)}
+
+/* lightbox */
+.lightbox{position:fixed;inset:0;z-index:100;background:rgba(17,17,17,.92);display:flex;align-items:center;justify-content:center;padding:32px;cursor:zoom-out}
+.lightbox img{max-height:90vh;max-width:min(90vw,780px);width:auto;height:auto;border-radius:var(--r);cursor:default}
+.lightbox-close{position:absolute;top:20px;right:20px;width:42px;height:42px;border-radius:50%;background:var(--bg);color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:transform .12s ease}
+.lightbox-close:hover{transform:scale(1.06)}
+.lightbox-close svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+body.lb-open{overflow:hidden}
+
+@media (min-width:900px){
+ :root{--sec:64px}
+ .film .tag{white-space:nowrap}
+ .display{font-size:clamp(38px,4.1vw,60px);line-height:.98}
+ .h2{font-size:clamp(16px,1.25vw,19px)}
+ .lead{font-size:15px;line-height:1.3}
+ .mq{margin-top:16px}
+ .mq-track span{font-size:clamp(28px,3.1vw,44px);padding:.16em .55em .18em 0}
+ .hero{gap:28px;padding-bottom:28px}
+ .hero h1{padding-top:20px}
+ .hero-mid{align-items:center}
+ .hero-mid .s{font-size:clamp(16px,1.35vw,21px)}
+ .band{padding:22px 0}
+ .band .it b{font-size:clamp(15px,1.15vw,18px)}
+ .film{padding:20px 0}
+ .film h3{margin-bottom:10px}
+ .big{font-size:clamp(20px,1.85vw,28px);line-height:1.08}
+ .info{margin-top:34px}
+ .info .n{font-size:clamp(36px,3.2vw,50px);margin-bottom:10px}
+ .contact{padding:calc(var(--sec) - .117 * clamp(38px,4.1vw,60px)) 0 var(--sec)}
+ .foot{padding:28px var(--m)}
+ .fp-top{padding-top:24px}
+ .fp-top .t .tag{font-size:clamp(17px,1.4vw,22px)}
+ .hero-img{margin-top:22px}
+ .hero-img+.row{margin-top:42px}
+ .row{margin-top:28px;padding:14px 0 30px}
+ .fp-next{margin-top:42px}
+}
+@media (min-width:900px) and (max-width:1199.98px){.film .main{grid-column:5/10}.film .media{grid-column:10/13}}
+@media (max-width:899.98px){
+ :root{--sec:56px}
+ .nav{justify-content:flex-start;gap:22px}.mq{margin-top:14px}
+ .hero{min-height:0;gap:32px}
+ .hero h1,.hero-mid .b,.hero-mid .s,.hero-mid .p,.hero-foot .a,.band .l,.band .it,.film .main,.film .media,.label,.bio-h,.bio-b,.info>div,.info .i1,.info .i2,.contact h2,.contact .c,.hi,.fp-top .bk,.fp-top .t,.row>.h2,.row>.c{grid-column:1/-1}
+ .hero-mid{row-gap:16px}
+ .hero-mid .s{margin-top:12px}
+ .band .l{margin-bottom:20px}.band .it{margin-bottom:20px}.band .it:last-child{margin-bottom:0}
+ .film{row-gap:14px}.film .media{order:-1;margin-bottom:4px}
+ .film h3{margin-bottom:10px}
+ .label{margin-bottom:14px}
+ .info{margin-top:32px}
+ .contact h2{margin-bottom:24px}
+ .row{row-gap:14px;padding-bottom:30px;margin-top:28px}
+ .hero-img+.row{margin-top:36px}
+ .fp-next{margin-top:40px}
+ .lightbox{padding:20px}
+ .foot{padding:30px var(--m)}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.mq-track{animation:none}}
+</style>
+</head>
+<body>
+<header class="hdr">
+ <nav class="nav" aria-label="Main"><a href="#direction">Direction</a><a href="#bio">Bio</a><a href="#contact">Contact</a></nav>
+ <a class="mq" href="#" aria-label="Yash Gupta — Home"><div class="mq-track" aria-hidden="true"><span>Yash Gupta</span><span>Yash Gupta</span><span>Yash Gupta</span><span>Yash Gupta</span><span>Yash Gupta</span><span>Yash Gupta</span><span>Yash Gupta</span><span>Yash Gupta</span><span>Yash Gupta</span><span>Yash Gupta</span><span>Yash Gupta</span><span>Yash Gupta</span><span>Yash Gupta</span><span>Yash Gupta</span><span>Yash Gupta</span><span>Yash Gupta</span></div></a>
+</header>
+
+<main id="home" class="view">
+<section class="hero">
+ <div class="g"><h1 class="display" tabindex="-1">Short films <img class="th" src="img/vaani-cover.jpg" width="1019" height="573" alt="" fetchpriority="high"> about care, technology and the people <img class="th" src="img/think-cover.jpg" width="1116" height="628" alt="" fetchpriority="high"> in between.</h1></div>
+ <div>
+  <div class="g hero-mid">
+   <div class="b"><a class="btn" href="#contact"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L17 7M9 7h8v8"/></svg></span><span class="lbl">Contact</span></a></div>
+   <div class="s">Writer / Director</div>
+   <p class="p">Yash Gupta is a filmmaker whose work uses visual storytelling to express what words often cannot.</p>
+  </div>
+ </div>
+</section>
+<section class="band"><div class="g">
+ <div class="l cap">Vaani<br>Official selections</div>
+ <div class="it"><b>FrameFest International Film Festival 2026</b><span class="cap">(Official Selection)</span></div>
+ <div class="it"><b>Satyajit Ritwik Mrinal International Kolkata Film Festival 2026</b><span class="cap">(Official Selection)</span></div>
+ <div class="it"><b>International Tagore Film Awards 2026</b><span class="cap">(Official Selection)</span></div>
+</div></section>
+
+<section class="sec" id="direction">
+ <div class="g"><h2 class="display sec-h">Direction</h2></div>
+ <div class="bar"></div>
+ <div class="g" style="display:block;padding:0 var(--m)">
+  <a class="film" href="#vaani">
+   <div class="main"><h3 class="display">Vaani</h3><p class="tag">A caretaker who needs care.</p><p class="by cap">Written and directed by Yash Gupta</p><span class="btn sm"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L17 7M9 7h8v8"/></svg></span><span class="lbl">Explore Film</span></span></div>
+   <div class="media"><img class="card" src="img/vaani-cover.jpg" width="1019" height="573" alt="Vaani cover still: a young woman in glasses and a pink top looks down into the camera in a kitchen, in watercolour style." loading="lazy" decoding="async"></div>
+  </a>
+  <a class="film" href="#think">
+   <div class="main"><h3 class="display">Think</h3><p class="tag">What if the virtual world turned into our reality?</p><p class="by cap">Written and directed by Yash Gupta</p><span class="btn sm"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L17 7M9 7h8v8"/></svg></span><span class="lbl">Explore Film</span></span></div>
+   <div class="media"><img class="card" src="img/think-cover.jpg" width="1116" height="628" alt="Think cover still: a young woman in a black t-shirt stands on park steps under trees, in a 2D comic illustration style." loading="lazy" decoding="async"></div>
+  </a>
+ </div>
+</section>
+
+<section class="sec" id="bio">
+ <div class="g"><h2 class="display sec-h">Bio</h2></div>
+ <div class="g rule" style="margin:0 var(--m);padding:0;column-gap:var(--m)">
+  <div class="bio-b">
+   <p class="big">He writes and directs, and sees filmmaking as a way of understanding the world as much as a career. <em>Camera angles, lighting, sound and editing are the tools he uses to carry emotion without relying only on dialogue.</em></p>
+   <p class="lead" style="margin-top:30px">His short films include <i>Vaani</i> and <i>Think</i>. He is drawn to direction, screenwriting and cinematography, and studies the films he watches to see how scenes are built and how characters grow.</p>
+  </div>
+ </div>
+ <div class="g info" style="padding:0 var(--m)">
+  <div class="i1"><div class="n">1</div><h3 class="h2">Education and reports</h3><p class="lead" style="font-size:14px;line-height:1.43;letter-spacing:0">B.Sc. (Visual Communication) from P.S.G College of Arts and Science, Coimbatore</p><p class="wt" style="margin-top:10px">World Cinema &amp; Appreciation Report:</p><div class="lnk"><a class="btn sm" href="https://drive.google.com/file/d/1wZU9dKh6qHbAGu2mTGlbXU9khKHn3u_m/view?usp=sharing" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L17 7M9 7h8v8"/></svg></span><span class="lbl">Read the report</span></a></div></div>
+  <div class="i2"><div class="n">2</div><h3 class="h2">Languages known</h3><p>English, Hindi and Tamil</p></div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="g">
+  <h2 class="display">Contact</h2>
+  <div class="c">
+   <p class="lead">Open to film projects, collaborations and conversations about&nbsp;storytelling.</p>
+   <div class="cap">Email</div><a class="btn plain" href="mailto:s.yashgupta05@gmail.com"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L17 7M9 7h8v8"/></svg></span><span class="lbl">s.yashgupta05@gmail.com</span></a>
+   <div class="cap">Phone</div><a class="btn plain" href="tel:+919787698670"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L17 7M9 7h8v8"/></svg></span><span class="lbl">+91 9787698670</span></a>
+   <div class="cap">WhatsApp</div><a class="btn plain" href="https://wa.me/919787698670" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L17 7M9 7h8v8"/></svg></span><span class="lbl">Message on WhatsApp</span></a>
+  </div>
+ </div>
+</section>
+</main>
+
+<main id="vaani" class="view" hidden>
+ <div class="g fp-top">
+  <div class="bk"><a class="back cap" href="#direction"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 12H6M11 6l-6 6 6 6"/></svg></i>Direction</a></div>
+  <div class="t"><h1 class="display" tabindex="-1">Vaani</h1><p class="tag">A caretaker who needs care.</p><div class="cr"><div class="cap">Written and directed by</div><div>Yash Gupta</div></div></div>
+ </div>
+ <div class="g hero-img"><div class="hi"><img class="card" src="img/vaani-cover.jpg" width="1019" height="573" alt="Vaani: a young woman in glasses and a pink top looks down into the camera in a kitchen, in watercolour style."></div></div>
+ <div class="g" style="display:block;padding:0 var(--m)">
+  <section class="row"><h2 class="h2">Director’s statement</h2><div class="c"><p class="lead">Vaani began with a simple question: who looks after the person who looks after everyone else? Caretakers give so much attention to others that their own needs go quiet, and quiet needs are easy to miss.</p><p class="lead">I wanted to tell this story gently and without spectacle. The film stays close to small gestures, ordinary rooms and unspoken moments, because that is where care and its absence are felt most.</p></div></section>
+  <section class="row"><h2 class="h2">Screenplay</h2><div class="c"><a class="btn" href="https://drive.google.com/file/d/1GdxRNAViG3hHVzBfjKwR4htFGJ_ZkTkF/view?usp=sharing" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L17 7M9 7h8v8"/></svg></span><span class="lbl">Read the screenplay</span></a></div></section>
+  <section class="row"><h2 class="h2">Watch</h2><div class="c"><a class="btn" href="https://drive.google.com/drive/folders/1qCzv6nkf-iopAaBp8O6K001pm6T8ovNu" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L17 7M9 7h8v8"/></svg></span><span class="lbl">Watch the short film</span></a></div></section>
+  <section class="row"><h2 class="h2">Official selections</h2><div class="c"><ol class="sel"><li>FrameFest International Film Festival 2026 (Official Selection)</li><li>Satyajit Ritwik Mrinal International Kolkata Film Festival 2026 (Official Selection)</li><li>International Tagore Film Awards 2026 (Official Selection)</li></ol><a class="btn sm" href="https://drive.google.com/file/d/1wN25aaQwqlx7v9JyDfnXq-u3DSQ7rIoO/view?usp=sharing" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L17 7M9 7h8v8"/></svg></span><span class="lbl">View Credentials</span></a></div></section>
+  <section class="row"><h2 class="h2">Poster</h2><div class="c"><button type="button" class="poster-btn" data-poster="img/vaani-poster.jpg" data-alt="Vaani poster: a young woman in glasses tends to an older woman seated in a yellow and orange sari. Written and directed by Yash Gupta." aria-label="View Vaani poster larger"><img class="poster" src="img/vaani-poster.jpg" width="776" height="1164" alt="Vaani poster: a young woman in glasses tends to an older woman seated in a yellow and orange sari. Written and directed by Yash Gupta." loading="lazy" decoding="async"><span class="poster-hint cap">Click to enlarge</span></button></div></section>
+ </div>
+ <nav class="fp-next" aria-label="More films">
+  <div><span class="cap">Next film</span><a class="fp-next-link" href="#think"><span class="display">Think</span><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12M13 6l6 6-6 6"/></svg></i></a></div>
+ </nav>
+</main>
+
+<main id="think" class="view" hidden>
+ <div class="g fp-top">
+  <div class="bk"><a class="back cap" href="#direction"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 12H6M11 6l-6 6 6 6"/></svg></i>Direction</a></div>
+  <div class="t"><h1 class="display" tabindex="-1">Think</h1><p class="tag">What if the virtual world turned into our reality?</p><div class="cr"><div class="cap">Written and directed by</div><div>Yash Gupta</div></div></div>
+ </div>
+ <div class="g hero-img"><div class="hi"><img class="card" src="img/think-cover.jpg" width="1116" height="628" alt="Think: a young woman in a black t-shirt stands on park steps under trees, in a 2D comic illustration style."></div></div>
+ <div class="g" style="display:block;padding:0 var(--m)">
+  <section class="row"><h2 class="h2">Director’s statement</h2><div class="c"><p class="lead">We already spend much of our lives behind screens, and the line between what we see online and what we live keeps thinning. Think imagines the moment that line disappears.</p><p class="lead">I am less interested in warning about technology than in asking what we would hold on to if the virtual became real. The film uses the language of the camera, light and sound to make that question felt rather than explained.</p></div></section>
+  <section class="row"><h2 class="h2">Screenplay</h2><div class="c"><a class="btn" href="https://drive.google.com/file/d/1U7AIwKOjAVIYijgjqq0BxJ_ZfUO1kiQE/view?usp=sharing" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L17 7M9 7h8v8"/></svg></span><span class="lbl">Read the screenplay</span></a></div></section>
+  <section class="row"><h2 class="h2">Watch</h2><div class="c"><a class="btn" href="https://drive.google.com/file/d/1s5KfytgdP4QbCgrMyyT_jWvf_vTbHSQ5/view?usp=sharing" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L17 7M9 7h8v8"/></svg></span><span class="lbl">Watch the short film</span></a></div></section>
+  <section class="row"><h2 class="h2">Certificate of appreciation</h2><div class="c"><p class="one">“Wildlife Week 2023” Short Films, Certificate of Appreciation</p><a class="btn sm" href="https://drive.google.com/file/d/1xf-_nCRAOGbHUl_8-BU2hMzcx-JQzF6F/view?usp=sharing" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L17 7M9 7h8v8"/></svg></span><span class="lbl">View Credential</span></a></div></section>
+  <section class="row"><h2 class="h2">Poster</h2><div class="c"><button type="button" class="poster-btn" data-poster="img/think-poster.jpg" data-alt="Think poster: a young woman looks off to the side in a park. What if the virtual world turned into our reality? Starring Sowmika. Written and directed by Yash Gupta." aria-label="View Think poster larger"><img class="poster" src="img/think-poster.jpg" width="900" height="1350" alt="Think poster: a young woman looks off to the side in a park. What if the virtual world turned into our reality? Starring Sowmika. Written and directed by Yash Gupta." loading="lazy" decoding="async"><span class="poster-hint cap">Click to enlarge</span></button></div></section>
+ </div>
+ <nav class="fp-next" aria-label="More films">
+  <div><span class="cap">Previous film</span><a class="fp-next-link prev" href="#vaani"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 12H6M11 6l-6 6 6 6"/></svg></i><span class="display">Vaani</span></a></div>
+ </nav>
+</main>
+
+<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Poster preview" hidden>
+ <button type="button" class="lightbox-close" id="lb-close" aria-label="Close poster preview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+ <img id="lb-img" src="" alt="">
+</div>
+
+<footer class="foot"><p class="display">Movies mate, movies.</p><p class="rights">© 2026 Yash Gupta. All rights reserved.</p></footer>
+
+<script>
+(function(){
+ var titles={home:"Yash Gupta",vaani:"Vaani — Yash Gupta",think:"Think — Yash Gupta"};
+ var films=["vaani","think"],views=["home","vaani","think"],current="home";
+ function jumpTop(){try{window.scrollTo({top:0,left:0,behavior:"instant"})}catch(e){window.scrollTo(0,0)}}
+ function show(id){
+  views.forEach(function(v){document.getElementById(v).hidden=(v!==id)});
+  document.title=titles[id]||titles.home;
+ }
+ function route(){
+  var h=location.hash.slice(1);
+  if(films.indexOf(h)>-1){
+   current=h;
+   show(h);
+   jumpTop();
+   var heading=document.querySelector("#"+h+" h1");
+   if(heading)heading.focus({preventScroll:true});
+   return;
+  }
+  var wasFilm=(current!=="home");
+  current="home";
+  show("home");
+  var t=document.getElementById(h);
+  if(t&&["direction","bio","contact"].indexOf(h)>-1){
+   if(wasFilm){t.scrollIntoView({behavior:"auto"})}else{t.scrollIntoView()}
+  }else{
+   jumpTop();
+  }
+ }
+ window.addEventListener("hashchange",route);
+ route();
+
+ /* Poster lightbox */
+ var lb=document.getElementById("lightbox"),lbImg=document.getElementById("lb-img"),lbClose=document.getElementById("lb-close"),lastFocus=null;
+ function openLb(src,alt,opener){
+  lastFocus=opener||null;
+  lbImg.src=src;lbImg.alt=alt||"";
+  lb.hidden=false;document.body.classList.add("lb-open");
+  lbClose.focus();
+ }
+ function closeLb(){
+  if(lb.hidden)return;
+  lb.hidden=true;document.body.classList.remove("lb-open");
+  lbImg.src="";
+  if(lastFocus)lastFocus.focus();
+ }
+ document.querySelectorAll(".poster-btn").forEach(function(btn){
+  btn.addEventListener("click",function(){openLb(btn.dataset.poster,btn.dataset.alt,btn)});
+ });
+ lbClose.addEventListener("click",closeLb);
+ lb.addEventListener("click",function(e){if(e.target===lb)closeLb()});
+ document.addEventListener("keydown",function(e){if(e.key==="Escape")closeLb()});
+})();
+</script>
+</body>
+</html>
